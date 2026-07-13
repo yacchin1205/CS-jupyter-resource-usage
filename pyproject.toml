@@ -1,7 +1,7 @@
 [build-system]
 requires = [
     "hatchling>=1.5.0",
-    "jupyterlab>=4.0,<5",
+    "jupyterlab>=4.0,<4.6",
     "pip",
 ]
 build-backend = "hatchling.build"
